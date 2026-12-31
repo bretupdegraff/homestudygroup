@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Study Group</title>
+    <title>Luke Bible Study Group</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <div class="container">
-            <h1>Home Study Group</h1>
-            <p class="tagline">Collaborative Learning for Everyone</p>
+            <h1>Luke Bible Study Group</h1>
+            <p class="tagline">A Journey Through the Gospel of Luke</p>
         </div>
     </header>
 
@@ -18,8 +18,8 @@
         <div class="container">
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#schedule">Schedule</a></li>
-                <li><a href="#resources">Resources</a></li>
+                <li><a href="#schedule">Luke Schedule</a></li>
+                <li><a href="#weekly-notes">Weekly Notes</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -28,52 +28,290 @@
     <main>
         <section id="about" class="container">
             <h2>About Our Study Group</h2>
-            <p>Welcome to the Home Study Group! We're a community dedicated to learning together and supporting each other's educational goals.</p>
-        </section>
-
-        <section id="schedule" class="container">
-            <h2>Study Schedule</h2>
-            <div class="schedule-grid">
-                <div class="schedule-item">
-                    <h3>Monday & Wednesday</h3>
-                    <p>7:00 PM - 9:00 PM</p>
-                    <p>Mathematics & Science</p>
-                </div>
-                <div class="schedule-item">
-                    <h3>Tuesday & Thursday</h3>
-                    <p>6:30 PM - 8:30 PM</p>
-                    <p>Languages & Literature</p>
-                </div>
-                <div class="schedule-item">
-                    <h3>Saturday</h3>
-                    <p>2:00 PM - 4:00 PM</p>
-                    <p>History & Social Studies</p>
+            <div class="about-content">
+                <p>Welcome to our Luke Bible Study Group! We're a community dedicated to studying the Gospel of Luke together and exploring its rich spiritual insights.</p>
+                
+                <div class="meeting-info">
+                    <h3>Meeting Details</h3>
+                    <p><strong>When:</strong> Every Monday</p>
+                    <p><strong>Time:</strong> 6:00 PM - 8:00 PM</p>
+                    <p><strong>Who:</strong> All are welcome!</p>
                 </div>
             </div>
         </section>
 
-        <section id="resources" class="container">
-            <h2>Resources</h2>
-            <ul class="resources-list">
-                <li>Study guides and notes</li>
-                <li>Practice problems and solutions</li>
-                <li>Recommended textbooks and websites</li>
-                <li>Video tutorials and lectures</li>
-                <li>Group discussion forum</li>
-            </ul>
+        <section id="schedule" class="container">
+            <h2>Luke Study Schedule</h2>
+            <p class="schedule-intro">Our study begins January 11, 2027. We'll work through the Gospel of Luke, completing one week of study each Monday evening.</p>
+            
+            <div class="schedule-tabs">
+                <button class="tab-button active" onclick="showWeek(1)">Week 1</button>
+                <button class="tab-button" onclick="showWeek(2)">Week 2</button>
+                <button class="tab-button" onclick="showWeek(3)">Week 3</button>
+                <button class="tab-button" onclick="showWeek(4)">Week 4</button>
+                <button class="tab-button" onclick="showWeek(5)">Week 5</button>
+                <button class="tab-button" onclick="showWeek(6)">Week 6</button>
+                <button class="tab-button" onclick="showWeek(7)">Week 7</button>
+                <button class="tab-button" onclick="showWeek(8)">Week 8</button>
+                <button class="tab-button" onclick="showWeek(9)">Week 9</button>
+                <button class="tab-button" onclick="showWeek(10)">Week 10</button>
+                <button class="tab-button" onclick="showWeek(11)">Week 11</button>
+                <button class="tab-button" onclick="showWeek(12)">Week 12</button>
+            </div>
+
+            <div class="schedule-content">
+                <div id="week1" class="week-content active">
+                    <h3>Week 1 - January 11, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 1</p>
+                    <p><strong>Focus:</strong> An introduction to Luke's purpose and the foretelling of John the Baptist and Jesus.</p>
+                    <ul>
+                        <li>Who is Luke? (Colossians 4:14, Acts 16:10, 2 Timothy 4:11)</li>
+                        <li>Why did he write the book of Luke?</li>
+                        <li>The Annunciation to Zechariah and Mary</li>
+                        <li>The Fulfillment of Prophecy</li>
+                    </ul>
+                </div>
+
+                <div id="week2" class="week-content">
+                    <h3>Week 2 - January 18, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 2-3</p>
+                    <p><strong>Focus:</strong> The birth of Jesus, presentation in the temple, and John the Baptist preparing the way.</p>
+                </div>
+
+                <div id="week3" class="week-content">
+                    <h3>Week 3 - January 25, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 4-5</p>
+                    <p><strong>Focus:</strong> Jesus is tested in the wilderness, rejected at Nazareth, drives out demons, and calls his first disciples.</p>
+                </div>
+
+                <div id="week4" class="week-content">
+                    <h3>Week 4 - February 1, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 6-7</p>
+                    <p><strong>Focus:</strong> The Sermon on the Plain, the Twelve Apostles, teachings about love and judgment.</p>
+                </div>
+
+                <div id="week5" class="week-content">
+                    <h3>Week 5 - February 8, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 8-9</p>
+                    <p><strong>Focus:</strong> Parables and miracles, Jesus calms the storm, Peter's declaration, the Transfiguration.</p>
+                </div>
+
+                <div id="week6" class="week-content">
+                    <h3>Week 6 - February 15, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 10-11</p>
+                    <p><strong>Focus:</strong> Jesus sends out the 72, the Good Samaritan, Jesus' teaching on prayer.</p>
+                </div>
+
+                <div id="week7" class="week-content">
+                    <h3>Week 7 - February 22, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 12-13 (14?)</p>
+                    <p><strong>Focus:</strong> Warnings and encouragements, parables about worry and kingdom growth.</p>
+                </div>
+
+                <div id="week8" class="week-content">
+                    <h3>Week 8 - March 1, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 14-16</p>
+                    <p><strong>Focus:</strong> The cost of discipleship, parables of the lost sheep, lost coin, and lost son.</p>
+                </div>
+
+                <div id="week9" class="week-content">
+                    <h3>Week 9 - March 8, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 17-19</p>
+                    <p><strong>Focus:</strong> Jesus heals ten lepers, teachings on the kingdom, Zacchaeus, and Jesus' entry into Jerusalem.</p>
+                </div>
+
+                <div id="week10" class="week-content">
+                    <h3>Week 10 - March 15, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 20-22</p>
+                    <p><strong>Focus:</strong> Jesus' authority questioned, the Last Supper, Jesus' arrest and trial.</p>
+                </div>
+
+                <div id="week11" class="week-content">
+                    <h3>Week 11 - March 22, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 23</p>
+                    <p><strong>Focus:</strong> The Crucifixion and death of Jesus.</p>
+                </div>
+
+                <div id="week12" class="week-content">
+                    <h3>Week 12 - March 29, 2027</h3>
+                    <p class="study-chapters"><strong>Reading:</strong> Luke 24</p>
+                    <p><strong>Focus:</strong> The Resurrection, the road to Emmaus, Jesus appears to the disciples, and the Ascension.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="weekly-notes" class="container">
+            <h2>Weekly Notes & Preparation</h2>
+            <p class="notes-intro">Below you'll find preparation notes for upcoming weeks and study notes from completed meetings.</p>
+            
+            <div class="notes-filter">
+                <button class="filter-btn active" onclick="filterNotes('all')">All Weeks</button>
+                <button class="filter-btn" onclick="filterNotes('upcoming')">Upcoming</button>
+                <button class="filter-btn" onclick="filterNotes('completed')">Completed</button>
+            </div>
+
+            <div class="notes-container">
+                <div class="note-card upcoming" data-week="1">
+                    <div class="note-header">
+                        <h3>Week 1 - January 11, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 1</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 1 before Monday. Consider these questions:</p>
+                        <ul>
+                            <li>Who is Luke? What do we know about him?</li>
+                            <li>Why do you think Gabriel made Zechariah mute?</li>
+                            <li>What do the songs of Zechariah and Mary tell us about their faith?</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="2">
+                    <div class="note-header">
+                        <h3>Week 2 - January 18, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 2-3</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 2-3 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="3">
+                    <div class="note-header">
+                        <h3>Week 3 - January 25, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 4-5</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 4-5 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="4">
+                    <div class="note-header">
+                        <h3>Week 4 - February 1, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 6-7</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 6-7 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="5">
+                    <div class="note-header">
+                        <h3>Week 5 - February 8, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 8-9</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 8-9 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="6">
+                    <div class="note-header">
+                        <h3>Week 6 - February 15, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 10-11</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 10-11 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="7">
+                    <div class="note-header">
+                        <h3>Week 7 - February 22, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 12-13 (14?)</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 12-13 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="8">
+                    <div class="note-header">
+                        <h3>Week 8 - March 1, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 14-16</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 14-16 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="9">
+                    <div class="note-header">
+                        <h3>Week 9 - March 8, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 17-19</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 17-19 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="10">
+                    <div class="note-header">
+                        <h3>Week 10 - March 15, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 20-22</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 20-22 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="11">
+                    <div class="note-header">
+                        <h3>Week 11 - March 22, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 23</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 23 before Monday.</p>
+                    </div>
+                </div>
+
+                <div class="note-card upcoming" data-week="12">
+                    <div class="note-header">
+                        <h3>Week 12 - March 29, 2027</h3>
+                        <span class="note-status">Upcoming</span>
+                    </div>
+                    <p class="note-chapters"><strong>Luke 24</strong></p>
+                    <div class="note-content">
+                        <h4>Preparation:</h4>
+                        <p>Read Luke 24 before Monday.</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="contact" class="container">
             <h2>Get In Touch</h2>
-            <p>Have questions? Want to join us? Reach out to us:</p>
-            <p><strong>Email:</strong> <a href="mailto:info@homestudygroup.com">info@homestudygroup.com</a></p>
-            <p><strong>Meeting Location:</strong> Online via Video Conference</p>
+            <p>Have questions? Want to join us? We'd love to hear from you!</p>
+            <p><strong>Email:</strong> <a href="mailto:bretupdegraff@gmail.com">bretupdegraff@gmail.com</a></p>
         </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Home Study Group. All rights reserved.</p>
+            <p>&copy; 2026 Luke Bible Study Group. All rights reserved.</p>
         </div>
     </footer>
 
