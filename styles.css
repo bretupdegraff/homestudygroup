@@ -19,10 +19,10 @@ body {
 
 /* Header - Compact and Professional */
 header {
-    background-color: #fff;
-    padding: 20px 0;
-    border-bottom: 3px solid #7a9b7f;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    background-color: #5a7a5f;
+    padding: 25px 0;
+    border-bottom: 3px solid #4a6450;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 header .container {
@@ -33,14 +33,14 @@ header .container {
 
 header h1 {
     font-size: 1.8em;
-    color: #5a7a5f;
+    color: #fff;
     font-weight: 600;
     letter-spacing: -0.5px;
 }
 
 header .tagline {
     font-size: 0.95em;
-    color: #7a9b7f;
+    color: #d4e0d7;
     font-style: normal;
     font-weight: 400;
 }
@@ -154,6 +154,45 @@ h4 {
 
 .meeting-info strong {
     color: #5a7a5f;
+}
+
+/* Location Details */
+.location-details {
+    background: linear-gradient(135deg, #e8f0eb 0%, #f0f8f4 100%);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid #7a9b7f;
+    margin-top: 30px;
+}
+
+.location-details h3 {
+    color: #5a7a5f;
+    margin-bottom: 15px;
+}
+
+.location-details p {
+    margin: 12px 0;
+    color: #3d4f41;
+    font-size: 1.05em;
+    line-height: 1.8;
+}
+
+.email-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 28px;
+    background-color: #7a9b7f;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.email-link:hover {
+    background-color: #5a7a5f;
+    box-shadow: 0 4px 12px rgba(90, 122, 95, 0.2);
+    transform: translateY(-2px);
 }
 
 /* Schedule Tabs */
